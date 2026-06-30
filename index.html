@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Relevant People | Enterprise ICT Infrastructure & Services</title>
+  <meta name="description" content="Relevant People Pty Ltd is a premier ICT integrator delivering technically innovative and complex network, telecommunications, cloud, cybersecurity, and consulting services.">
+  <meta name="keywords" content="ICT infrastructure, network integration, telecommunications, cloud hosting, cybersecurity SOC, network operations center NOC, corporate ICT, Relevant People, South Africa ICT">
+  <meta name="author" content="Relevant People Pty Ltd">
+  
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Glows -->
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo" id="nav-logo">
+        <svg class="logo-svg" viewBox="0 0 500 120" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#00f2fe" />
+              <stop offset="100%" stop-color="#4facfe" />
+            </linearGradient>
+            <linearGradient id="logo-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#8a2be2" />
+              <stop offset="100%" stop-color="#00f2fe" />
+            </linearGradient>
+          </defs>
+          <!-- Network node icon -->
+          <g transform="translate(10, 10)">
+            <circle cx="50" cy="50" r="10" fill="url(#logo-grad)" />
+            <circle cx="20" cy="30" r="6" fill="url(#logo-accent)" />
+            <circle cx="20" cy="70" r="6" fill="url(#logo-grad)" />
+            <circle cx="80" cy="30" r="6" fill="url(#logo-grad)" />
+            <circle cx="80" cy="70" r="6" fill="url(#logo-accent)" />
+            <!-- Connection lines -->
+            <line x1="50" y1="50" x2="20" y2="30" stroke="rgba(0, 242, 254, 0.4)" stroke-width="2" />
+            <line x1="50" y1="50" x2="20" y2="70" stroke="rgba(0, 242, 254, 0.4)" stroke-width="2" />
+            <line x1="50" y1="50" x2="80" y2="30" stroke="rgba(0, 242, 254, 0.4)" stroke-width="2" />
+            <line x1="50" y1="50" x2="80" y2="70" stroke="rgba(0, 242, 254, 0.4)" stroke-width="2" />
+            <line x1="20" y1="30" x2="20" y2="70" stroke="rgba(138, 43, 226, 0.3)" stroke-width="1.5" />
+            <line x1="80" y1="30" x2="80" y2="70" stroke="rgba(138, 43, 226, 0.3)" stroke-width="1.5" />
+          </g>
+          <!-- Typography -->
+          <text x="115" y="55" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="34" fill="#ffffff" letter-spacing="1">RELEVANT</text>
+          <text x="115" y="85" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="24" fill="#00f2fe" letter-spacing="4">PEOPLE</text>
+        </svg>
+      </a>
+      
+      <button class="mobile-nav-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About Us</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#structure" class="nav-link">Structure</a></li>
+        <li><a href="#references" class="nav-link">References</a></li>
+        <li><a href="#contact" class="nav-btn">Get In Touch</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-bg" style="background-image: url('assets/hero_banner.png');"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge"><i class="fa-solid fa-circle-nodes"></i> Next-Gen ICT Infrastructure Integrator</div>
+        <h1 class="hero-title">Connecting Technology, <br><span class="gradient-text">Empowering Business.</span></h1>
+        <p class="hero-subtitle">Relevant People Pty Ltd designs, deploys, and supports technically innovative solutions for small-medium to large-scale telecommunications and network architectures.</p>
+        <div class="hero-actions">
+          <a href="#services" class="btn btn-primary">Our ICT Services <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#about" class="btn btn-secondary">Learn More</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-glow-core"></div>
+        <div class="visual-elements">
+          <div class="tech-card glass card-noc">
+            <div class="card-icon"><i class="fa-solid fa-server"></i></div>
+            <div class="card-desc">
+              <h4>NOC Operations</h4>
+              <p>24/7/365 Systems Support</p>
+            </div>
+            <div class="pulse-line"></div>
+          </div>
+          <div class="tech-card glass card-soc">
+            <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="card-desc">
+              <h4>Cybersecurity</h4>
+              <p>Advanced Threat Detection</p>
+            </div>
+            <div class="pulse-line"></div>
+          </div>
+          <div class="tech-card glass card-cloud">
+            <div class="card-icon"><i class="fa-solid fa-cloud"></i></div>
+            <div class="card-desc">
+              <h4>Cloud Architectures</h4>
+              <p>PaaS, IaaS & SaaS Integrations</p>
+            </div>
+            <div class="pulse-line"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Quick Stats Bar -->
+    <div class="stats-bar">
+      <div class="stats-container">
+        <div class="stat-item">
+          <span class="stat-number">2016</span>
+          <span class="stat-label">Founded</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">ICT Capabilities</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">100%</span>
+          <span class="stat-label">End-to-End Delivery</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">Best-Breed</span>
+          <span class="stat-label">Technology Partners</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="about-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">WHO WE ARE</span>
+        <h2 class="section-title">Enabling High-Scale Tech Infrastructure</h2>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Story / Text -->
+        <div class="about-content">
+          <h3>The Relevant People Journey</h3>
+          <p class="about-lead">Founded in 2016 by Mxolisi Trevor Mbele, Managing Director, Relevant People was inspired by decades of IT advisory consulting spanning Europe, the Middle East, and Africa's top ICT providers.</p>
+          <p>We leverage extensive knowledge and cross-industry experience in financial, mining, manufacturing, retail, and public sectors to establish a brand built on strong partnerships, mutual trust, and uncompromising engineering standards. By coupling industry-standard components from the world's leading technology vendors with our highly specialized in-house management, we deploy infrastructure that scales seamlessly.</p>
+          
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fa-solid fa-users-gear"></i></div>
+              <div class="highlight-text">
+                <h4>Highly Empowered Team</h4>
+                <p>An expert mix of IT professionals, engineers, accountants, and MBAs.</p>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <div class="highlight-icon"><i class="fa-solid fa-lightbulb"></i></div>
+              <div class="highlight-text">
+                <h4>Tacit Interaction Culture</h4>
+                <p>Fostering team learning, collaboration, and rapid business problem solving.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Mission/Vision Cards -->
+        <div class="about-cards">
+          <div class="tabs-nav">
+            <button class="tab-btn active" data-tab="mission">Mission</button>
+            <button class="tab-btn" data-tab="culture">Our Culture</button>
+            <button class="tab-btn" data-tab="values">Our Values</button>
+          </div>
+          
+          <div class="tabs-content">
+            <!-- Mission Tab -->
+            <div class="tab-panel active" id="tab-mission">
+              <div class="panel-inner glass">
+                <i class="fa-solid fa-bullseye panel-icon"></i>
+                <h3>Our Mission</h3>
+                <p>To deliver a distinctive competitive advantage to our customers by combining technology and industry leadership with a complete focus on satisfying customer requirements, both short and long term.</p>
+                <p>We aim to continuously meet expectations by providing quality, timely, and cost-effective value-added solutions through excellent service delivered by highly-trained and motivated professionals.</p>
+              </div>
+            </div>
+
+            <!-- Culture Tab -->
+            <div class="tab-panel" id="tab-culture">
+              <div class="panel-inner glass">
+                <i class="fa-solid fa-people-group panel-icon"></i>
+                <h3>Tacit Interaction</h3>
+                <p>We believe in organizational effectiveness through learning, collaboration, innovation, and enhancing our interactions with customers, suppliers, vendors, and the wider business environment.</p>
+                <p>Our team is empowered to differentiate themselves and drive productivity through continuous information exchange and collective problem solving.</p>
+              </div>
+            </div>
+
+            <!-- Values Tab -->
+            <div class="tab-panel" id="tab-values">
+              <div class="panel-inner glass">
+                <i class="fa-solid fa-handshake-angle panel-icon"></i>
+                <h3>Core Principles</h3>
+                <div class="values-grid">
+                  <div class="value-item">
+                    <span class="value-bullet">F</span>
+                    <div>
+                      <strong>Flexibility</strong>
+                      <p>Adapting agility and scaling with our client's changing system demands.</p>
+                    </div>
+                  </div>
+                  <div class="value-item">
+                    <span class="value-bullet">I</span>
+                    <div>
+                      <strong>Integrity</strong>
+                      <p>Adhering to strict corporate governance and transparent partnerships.</p>
+                    </div>
+                  </div>
+                  <div class="value-item">
+                    <span class="value-bullet">T</span>
+                    <div>
+                      <strong>Teamwork</strong>
+                      <p>Collaborative strength combined across multi-disciplinary engineering fields.</p>
+                    </div>
+                  </div>
+                  <div class="value-item">
+                    <span class="value-bullet">I</span>
+                    <div>
+                      <strong>Innovation</strong>
+                      <p>Continuously deploying technically advanced, best-of-breed technology solutions.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Our People Info -->
+      <div class="people-showcase glass">
+        <div class="people-icon-group">
+          <i class="fa-solid fa-microchip"></i>
+          <i class="fa-solid fa-network-wired"></i>
+          <i class="fa-solid fa-gears"></i>
+          <i class="fa-solid fa-calculator"></i>
+          <i class="fa-solid fa-briefcase"></i>
+        </div>
+        <div class="people-details">
+          <h3>Combined Depth of Multi-Disciplinary Expertise</h3>
+          <p>Our team includes leading telecom and IT professionals, electronics, electrical and mechanical engineers, professional accountants, and MBA graduates with extensive international commercial experience.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">CAPABILITIES</span>
+        <h2 class="section-title">Next-Generation ICT Capabilities</h2>
+        <p class="section-desc">We deliver comprehensive, end-to-end integration and support using cutting edge methodologies and leading global vendors.</p>
+        <div class="header-line"></div>
+      </div>
+
+      <!-- Filter Categories -->
+      <div class="services-filter">
+        <button class="filter-btn active" data-filter="all">All Capabilities</button>
+        <button class="filter-btn" data-filter="infra">Infrastructure & Networking</button>
+        <button class="filter-btn" data-filter="managed">Managed Services</button>
+        <button class="filter-btn" data-filter="security">Security & Cloud</button>
+        <button class="filter-btn" data-filter="consult">Consulting & Governance</button>
+      </div>
+
+      <!-- Services Grid -->
+      <div class="services-grid" id="services-grid">
+        
+        <!-- Service 1 -->
+        <div class="service-card glass" data-category="consult">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-comments"></i></div>
+          <h3>ICT Consulting & Advisory</h3>
+          <p class="service-tagline">Professionally Tailored Solutions</p>
+          <p class="service-text">Offering simplified, cost-effective expert consultation design processes that align with strategic digital growth plans and technology migrations.</p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card glass" data-category="managed">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-desktop"></i></div>
+          <h3>Service Management</h3>
+          <p class="service-tagline">End-to-End User Compute</p>
+          <p class="service-text">Complete management & support of user computing hardware, software licensing, commercial printing integrations, secure file systems and governance protocols.</p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card glass" data-category="managed">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-boxes-packing"></i></div>
+          <h3>Asset Management</h3>
+          <p class="service-tagline">Lifecycle & Procurement Optimization</p>
+          <p class="service-text">Managing inventories, auditing compliance, streamlining software renewals, and driving cost-efficiencies in enterprise IT procurement cycles.</p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card glass" data-category="infra">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+          <h3>Telecommunications</h3>
+          <p class="service-tagline">Broadband, Satellite & VoIP</p>
+          <p class="service-text">Providing reliable fibre optics, high-speed wireless networks, VSAT satellite communication networks, unified teleconferencing, and voice systems.</p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card glass" data-category="infra">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-network-wired"></i></div>
+          <h3>Infrastructure & Integration</h3>
+          <p class="service-tagline">Unified Connectivity & AV</p>
+          <p class="service-text">Installation and integration of Local Access Networks (LAN), Wide Access Networks (WAN), site-to-site VPNs, audio & visual systems, enterprise Wifi, and structural cabling.</p>
+        </div>
+
+        <!-- Service 6 -->
+        <div class="service-card glass" data-category="security">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-cloud-arrow-up"></i></div>
+          <h3>Cloud Computing</h3>
+          <p class="service-tagline">As-a-Service Deployments</p>
+          <p class="service-text">Implementing scalable Infrastructure as a Service (IaaS), Platform as a Service (PaaS), Messaging as a Service (MaaS), and Software as a Service (SaaS).</p>
+        </div>
+
+        <!-- Service 7 -->
+        <div class="service-card glass" data-category="managed">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-tower-observation"></i></div>
+          <h3>Network Management (NOC)</h3>
+          <p class="service-tagline">Proactive Systems Monitoring</p>
+          <p class="service-text">24/7 operations center monitoring switches, routers, firewalls, physical servers, wireless access points, VPN tunnels, and IoT deployments.</p>
+        </div>
+
+        <!-- Service 8 -->
+        <div class="service-card glass" data-category="security">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-shield-virus"></i></div>
+          <h3>Cybersecurity (SOC)</h3>
+          <p class="service-tagline">Advanced Threat Intelligence</p>
+          <p class="service-text">Continuous scanning, endpoint threat detection, immediate response mechanisms, risk governance, and regulatory compliance advisory.</p>
+        </div>
+
+        <!-- Service 9 -->
+        <div class="service-card glass" data-category="consult">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-diagram-project"></i></div>
+          <h3>Project Management</h3>
+          <p class="service-tagline">Methodological Project Execution</p>
+          <p class="service-text">Executing detailed operational assessments and managing deployment timelines with industry-standard, risk-mitigated delivery methodologies.</p>
+        </div>
+
+        <!-- Service 10 -->
+        <div class="service-card glass" data-category="consult">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-user-tie"></i></div>
+          <h3>Talent Resourcing</h3>
+          <p class="service-tagline">Enterprise Staffing Solutions</p>
+          <p class="service-text">Strategically sourcing, evaluating, and placing elite ICT engineers, administrators, developers, and project leaders inside client enterprises.</p>
+        </div>
+
+        <!-- Service 11 -->
+        <div class="service-card glass" data-category="consult">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-recycle"></i></div>
+          <h3>E-Waste Management</h3>
+          <p class="service-tagline">Sustainable Lifecycle Disposal</p>
+          <p class="service-text">Dissemination and environment-certified disposal, secure data sanitation, recycling, and hardware refurbishments under carbon-smart guidelines.</p>
+        </div>
+
+        <!-- Service 12 -->
+        <div class="service-card glass" data-category="managed">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-headset"></i></div>
+          <h3>Service Desk Support</h3>
+          <p class="service-tagline">24/7 Ticket SLA Management</p>
+          <p class="service-text">Dedicated IT service support following ITIL frameworks, providing 24/7/365 telephonic assistance, ticket resolutions, and remote desktop debugging.</p>
+        </div>
+
+        <!-- Service 13 -->
+        <div class="service-card glass" data-category="managed">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3>3rd Party Vendor Management</h3>
+          <p class="service-tagline">Unified SLA Contact Point</p>
+          <p class="service-text">Serving as a unified contact interface to cross-coordinate multiple SaaS, hardware, and telecom vendors, tracking issues and resolving disputes.</p>
+        </div>
+
+        <!-- Service 14 -->
+        <div class="service-card glass" data-category="security">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+          <h3>Automation & Digitalization</h3>
+          <p class="service-tagline">Operations Simplification</p>
+          <p class="service-text">Transitioning manual workflows into automated tasks, deploying RPA pipelines, and digitalizing analog records to boost company output velocity.</p>
+        </div>
+
+        <!-- Service 15 -->
+        <div class="service-card glass" data-category="security">
+          <div class="service-accent"></div>
+          <div class="service-icon"><i class="fa-solid fa-database"></i></div>
+          <h3>Data Centre Hosting</h3>
+          <p class="service-tagline">Hybrid Physical & Virtual Hosting</p>
+          <p class="service-text">Securely establishing dedicated infrastructure columns, hot-cold backups, co-locations, and fully modular virtualization layers with cloud security guarantees.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Structure Section -->
+  <section id="structure" class="structure-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">ORGANIZATIONAL TREE</span>
+        <h2 class="section-title">Leadership & Governance Structure</h2>
+        <p class="section-desc">Meet the core organizational architecture driving our business strategy and client engagements.</p>
+        <div class="header-line"></div>
+      </div>
+
+      <!-- Interactive Node Organogram Container -->
+      <div class="organogram-wrapper glass">
+        
+        <div class="organogram-container">
+          
+          <!-- Root Node: Managing Director -->
+          <div class="organogram-node root-node active" data-role="md">
+            <div class="role-badge">Executive</div>
+            <div class="node-icon"><i class="fa-solid fa-user-gear"></i></div>
+            <h3>Mxolisi Trevor Mbele</h3>
+            <p class="node-title">Managing Director</p>
+            <span class="click-details">Click to view role profile</span>
+          </div>
+
+          <!-- Connection Lines SVG -->
+          <div class="organogram-connectors">
+            <!-- These are animated and drawn dynamically or with CSS flex -->
+            <div class="connector-line vertical-main"></div>
+            <div class="connector-line horizontal-split"></div>
+            <div class="connector-branches">
+              <div class="branch"></div>
+              <div class="branch"></div>
+              <div class="branch"></div>
+            </div>
+          </div>
+
+          <!-- Second Level: Parallel Managers -->
+          <div class="sub-nodes-row">
+            
+            <!-- Node: Account Manager -->
+            <div class="organogram-node sub-node" data-role="am">
+              <div class="role-badge">Client Success</div>
+              <div class="node-icon"><i class="fa-solid fa-user-tie"></i></div>
+              <h3>Account Manager</h3>
+              <p class="node-title">Corporate Accounts</p>
+              <span class="click-details">Click to view role profile</span>
+            </div>
+
+            <!-- Node: Operations Manager -->
+            <div class="organogram-node sub-node" data-role="om">
+              <div class="role-badge">Delivery</div>
+              <div class="node-icon"><i class="fa-solid fa-gears"></i></div>
+              <h3>Operations Manager</h3>
+              <p class="node-title">NOC/SOC Infrastructure</p>
+              <span class="click-details">Click to view role profile</span>
+            </div>
+
+            <!-- Node: Marketing Manager -->
+            <div class="organogram-node sub-node" data-role="mm">
+              <div class="role-badge">Growth</div>
+              <div class="node-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <h3>Marketing Manager</h3>
+              <p class="node-title">Brand & Alliances</p>
+              <span class="click-details">Click to view role profile</span>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Sidebar display panel for node information -->
+        <div class="node-info-panel" id="node-info-panel">
+          <div class="panel-placeholder" id="panel-placeholder">
+            <i class="fa-solid fa-circle-info"></i>
+            <p>Select any leadership node to inspect operational scope and responsibilities within the ICT division.</p>
+          </div>
+          
+          <div class="panel-content hidden" id="panel-content">
+            <div class="panel-header-sub">
+              <span class="panel-category" id="node-category">Executive</span>
+              <h3 id="node-name">Mxolisi Trevor Mbele</h3>
+              <p class="node-subtitle-desc" id="node-role-title">Managing Director</p>
+            </div>
+            <hr class="panel-divider">
+            <div class="panel-body-sub">
+              <h4>Key Governance Scope</h4>
+              <ul id="node-scope">
+                <li>Directing company strategy, growth objectives & technological partnerships.</li>
+                <li>Leveraging EMEA-wide consulting expertise to oversee service levels.</li>
+                <li>Executing client partnerships across Mining, Financial, and Manufacturing.</li>
+              </ul>
+              <div class="panel-motto">
+                <i class="fa-solid fa-quote-left"></i>
+                <span id="node-motto">Directing technology infrastructure and services to shape competitive client strategies.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- References Section/Board -->
+  <section id="references" class="references-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">CREDIBILITY</span>
+        <h2 class="section-title">Valued Corporate Partners</h2>
+        <p class="section-desc">Our commitment to excellence is reflected in our working relationships with leadership across the industry.</p>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="references-grid">
+        
+        <!-- Reference Card 1 -->
+        <div class="reference-card glass">
+          <div class="quote-mark"><i class="fa-solid fa-quote-right"></i></div>
+          <div class="ref-company">Profsil PTY LTD</div>
+          <p class="ref-quote">"Relevant People has continually provided premium infrastructure services. Their technical advisory was key in simplifying our systems deployment, and delivering on-time, budget-aligned support."</p>
+          <div class="ref-person">
+            <div class="avatar-ph"><i class="fa-solid fa-user"></i></div>
+            <div class="person-details">
+              <h4>Lebogang Leeu</h4>
+              <p>Managing Director</p>
+            </div>
+          </div>
+          <div class="ref-contact">
+            <i class="fa-solid fa-phone"></i> <span>+27 72 212 2420</span>
+            <a href="tel:+27722122420" class="call-btn" aria-label="Call Lebogang Leeu"><i class="fa-solid fa-phone-flip"></i></a>
+          </div>
+        </div>
+
+        <!-- Reference Card 2 -->
+        <div class="reference-card glass">
+          <div class="quote-mark"><i class="fa-solid fa-quote-right"></i></div>
+          <div class="ref-company">Jireh Technologies PTY LTD</div>
+          <p class="ref-quote">"Their NOC operations, infrastructure integration, and telecom support helped streamline our commercial channels. The collaboration on high-scale client networks has been outstanding."</p>
+          <div class="ref-person">
+            <div class="avatar-ph"><i class="fa-solid fa-user"></i></div>
+            <div class="person-details">
+              <h4>Welcome Magagula</h4>
+              <p>Managing Director</p>
+            </div>
+          </div>
+          <div class="ref-contact">
+            <div class="contact-row">
+              <i class="fa-solid fa-building"></i> <span>+27 13 790 0129</span>
+            </div>
+            <div class="contact-row">
+              <i class="fa-solid fa-mobile-screen-button"></i> <span>+27 72 832 0104</span>
+            </div>
+            <div class="call-actions">
+              <a href="tel:+27137900129" class="call-btn" title="Work Phone"><i class="fa-solid fa-phone-slash" style="transform: rotate(135deg);"></i></a>
+              <a href="tel:+27728320104" class="call-btn" title="Mobile Phone"><i class="fa-solid fa-mobile-button"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reference Card 3 -->
+        <div class="reference-card glass">
+          <div class="quote-mark"><i class="fa-solid fa-quote-right"></i></div>
+          <div class="ref-company">Chabangu Technologies PTY LTD</div>
+          <p class="ref-quote">"Working with Mxolisi and the Relevant People engineering team gave our enterprise solutions a massive technical advantage. Their network and integration capabilities are world class."</p>
+          <div class="ref-person">
+            <div class="avatar-ph"><i class="fa-solid fa-user"></i></div>
+            <div class="person-details">
+              <h4>Katlego Chabangu</h4>
+              <p>Chief Executive</p>
+            </div>
+          </div>
+          <div class="ref-contact">
+            <i class="fa-solid fa-phone"></i> <span>+27 76 224 1674</span>
+            <a href="tel:+27762241674" class="call-btn" aria-label="Call Katlego Chabangu"><i class="fa-solid fa-phone-flip"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact-section scroll-reveal">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">GET IN TOUCH</span>
+        <h2 class="section-title">Let's Project the Future Together</h2>
+        <p class="section-desc">Have a complex network, cloud hosting, or systems integration requirement? Speak to our engineering advisory team.</p>
+        <div class="header-line"></div>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Info Panel -->
+        <div class="contact-info glass">
+          <h3>Contact Director</h3>
+          <p class="contact-lead-desc">Direct communications with our managing team for strategic partnerships and SLAs.</p>
+          
+          <div class="info-blocks">
+            <div class="info-block">
+              <div class="ib-icon"><i class="fa-solid fa-user-tie"></i></div>
+              <div class="ib-content">
+                <span>Managing Director</span>
+                <h4>Mxolisi Trevor Mbele</h4>
+              </div>
+            </div>
+            
+            <a href="tel:+27810434621" class="info-block interactive">
+              <div class="ib-icon"><i class="fa-solid fa-phone-volume"></i></div>
+              <div class="ib-content">
+                <span>Direct Line</span>
+                <h4>081 043 4621</h4>
+              </div>
+            </a>
+            
+            <a href="mailto:relevantpeople@icloud.co" class="info-block interactive">
+              <div class="ib-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+              <div class="ib-content">
+                <span>Enterprise Email</span>
+                <h4>relevantpeople@icloud.co</h4>
+              </div>
+            </a>
+          </div>
+
+          <div class="partnership-badge">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Proud ICT Integrator since 2016</span>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-container glass">
+          <h3>Request Consultation</h3>
+          <form id="contactForm" class="contact-form" autocomplete="on">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="c-name"><i class="fa-solid fa-user"></i> Full Name</label>
+                <input type="text" id="c-name" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="c-company"><i class="fa-solid fa-building"></i> Company</label>
+                <input type="text" id="c-company" name="company" placeholder="Enterprise Pty Ltd">
+              </div>
+            </div>
+            
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="c-email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+                <input type="email" id="c-email" name="email" placeholder="john@enterprise.com" required>
+              </div>
+              <div class="form-group">
+                <label for="c-phone"><i class="fa-solid fa-phone"></i> Phone Number</label>
+                <input type="tel" id="c-phone" name="phone" placeholder="+27 82 123 4567" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="c-service"><i class="fa-solid fa-toolbox"></i> Primary Capability Needed</label>
+              <select id="c-service" name="service">
+                <option value="" disabled selected>Select a Service</option>
+                <option value="consulting">ICT Consulting and Advisory</option>
+                <option value="network">Network Management (NOC) & Integration</option>
+                <option value="cybersecurity">Cybersecurity (SOC) Systems</option>
+                <option value="telecom">Telecommunications & Broadband</option>
+                <option value="cloud">Cloud Hosting & Virtualization</option>
+                <option value="resourcing">Talent Resourcing & Staffing</option>
+                <option value="other">Other Service</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="c-message"><i class="fa-solid fa-comments"></i> Message / Requirements</label>
+              <textarea id="c-message" name="message" rows="5" placeholder="Tell us briefly about your network or hosting requirements..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+              <span>Send Message</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div id="form-success" class="form-success-text hidden">
+              <i class="fa-solid fa-circle-check"></i> Form submitted successfully! We will contact you shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <svg class="footer-logo-svg" viewBox="0 0 500 120" xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="55" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="34" fill="#ffffff" letter-spacing="1">RELEVANT</text>
+          <text x="0" y="85" font-family="'Plus Jakarta Sans', sans-serif" font-weight="600" font-size="24" fill="#00f2fe" letter-spacing="4">PEOPLE</text>
+        </svg>
+        <p class="footer-brand-desc">Relevant People Pty Ltd is a specialized Information Communication Technology (ICT) infrastructure, telecommunications services, and integration company founded in 2016.</p>
+        <div class="social-links">
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Capabilities</a></li>
+          <li><a href="#structure">Team Architecture</a></li>
+          <li><a href="#references">References</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h4>ICT Services</h4>
+        <div class="footer-services-split">
+          <ul>
+            <li><a href="#services">Cybersecurity (SOC)</a></li>
+            <li><a href="#services">Network NOC</a></li>
+            <li><a href="#services">Cloud Computing</a></li>
+            <li><a href="#services">Telecommunications</a></li>
+          </ul>
+          <ul>
+            <li><a href="#services">ITIL Service Desk</a></li>
+            <li><a href="#services">Talent Resourcing</a></li>
+            <li><a href="#services">Infrastructure Integrations</a></li>
+            <li><a href="#services">Asset Governance</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta-block">
+        <h4>Global Vendor Quality</h4>
+        <p>Combining industry-standard components acquired through partnerships with leading global technology vendors.</p>
+        <div class="vendor-logos">
+          <span class="vendor-badge">LAN/WAN</span>
+          <span class="vendor-badge">SaaS</span>
+          <span class="vendor-badge">NOC/SOC</span>
+          <span class="vendor-badge">VOIP</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <div class="footer-bottom-container">
+        <p>&copy; 2026 Relevant People Pty Ltd. All Rights Reserved. Co. Reg: 2016/XXXXXX/07.</p>
+        <p>Designed with <i class="fa-solid fa-heart" style="color:var(--accent-cyan)"></i> for enterprise excellence.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
